@@ -1,8 +1,7 @@
-[**HOME**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Home)
-# __CONFIG.YML __
+[**HOME**](https://github.com/ShaneBeeStudios/hungergames/wiki/Home)
+# Config
 Default config with notes 
-```
-#!yaml
+```yaml
 settings:
     # If mobs will spawn in the arena, and their interval 
     spawn-mobs: true
@@ -171,7 +170,7 @@ leggings: DIAMOND_LEGGINGS name:&7Fancy_Pants lore:&eKeeps_your_legs_warm enchan
 
 ### POTIONS (as items):
 - You can add potions to your item list, they are done in this fashion:
-```
+```yaml
 POTION_ITEM potion:POTION_EFFECT_TYPE:DURATION:AMPLIFIER
 ```
 --**POTION ITEM**: You can use **POTION**, **SPLASH_POTION**, **LINGERING_POTION** or **TIPPED_ARROW**     
@@ -192,7 +191,7 @@ POTION_ITEM potion:POTION_EFFECT_TYPE:DURATION:AMPLIFIER
 ### POTION EFFECTS:
 - You can apply a potion effect to the player when they receive the kit.
 - Done like so:
-```
+```yaml
 POTION_EFFECT_TYPE:AMPLIFIER:DURATION
 ```
 --**POTION_EFFECT_TYPE**: You can use either [**Bukkit enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) or [**Minecraft Effect Namespaces**](https://minecraft.gamepedia.com/Status_effect#Effect_IDs)     
