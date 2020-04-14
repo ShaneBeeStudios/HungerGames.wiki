@@ -1,4 +1,4 @@
-[**HOME**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Home)
+[**HOME**](https://github.com/ShaneBeeStudios/hungergames/wiki/Home)
 # __ARENA SETUP__
 
 ### How to setup an arena:
