@@ -1,4 +1,4 @@
-[**HOME**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Home)
+[**HOME**](https://github.com/ShaneBeeStudios/hungergames/wiki/Home)
 # __ITEMS.YML__
 You can create a list of items that randomly generate in chests that you have placed in your arena.
 
@@ -74,7 +74,7 @@ bonus:
 
 ### **POTIONS** (as items):
 - You can add potions to your item list, they are done in this fashion:
-```
+```yaml
 POTION_ITEM potion:POTION_EFFECT_TYPE:DURATION:AMPLIFIER
 ```
 --**POTION ITEM**: You can use **POTION**, **SPLASH_POTION**, **LINGERING_POTION** or **TIPPED_ARROW**     
