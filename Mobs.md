@@ -1,4 +1,4 @@
-[**HOME**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Home)   
+[**HOME**](https://github.com/ShaneBeeStudios/hungergames/wiki/Home)   
 
 ## **Mobs Wiki**
 Here you can customize which mobs spawn in your arenas, as well as the chances for these mobs.   
