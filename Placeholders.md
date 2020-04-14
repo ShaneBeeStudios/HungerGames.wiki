@@ -1,4 +1,4 @@
-[**Home**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Home)
+[**Home**](https://github.com/ShaneBeeStudios/hungergames/wiki/Home)
 
 # **Placeholders**
 
