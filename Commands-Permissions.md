@@ -1,4 +1,4 @@
-[**HOME**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Home)
+[**HOME**](https://github.com/ShaneBeeStudios/hungergames/wiki/Home)
 # __COMMANDS & PERMISSIONS__
 
 When in game, you will be blocked from running non HG commands.   
