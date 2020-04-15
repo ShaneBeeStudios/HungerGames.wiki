@@ -4,6 +4,9 @@
 When in game, you will be blocked from running non HG commands.   
 To bypass this, the permission is `hg.command.bypass`   
 
+Users will be blocked from editing the arena when the game is not running.   
+Use the `hg.create` permission to be able to edit the arena.
+
 The base command for the game is `/hg`  
 Here is a list of subcommands
 
