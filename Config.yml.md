@@ -162,8 +162,6 @@ They receive this by using the command `/hg kit <name of kit>`
 # Here is a crazy one using a shulker box
 [05:19:58 INFO]: NBT string from ShaneBee:
 [05:19:58 INFO]: ORANGE_SHULKER_BOX 1 data:{BlockEntityTag:{Items:[{Slot:0b,id:"minecraft:potion",tag:{Potion:"minecraft:long_night_vision"},Count:1b},{Slot:1b,id:"minecraft:iron_boots",tag:{Damage:0},Count:1b},{Slot:2b,id:"minecraft:diamond_chestplate",tag:{Damage:0},Count:1b},{Slot:3b,id:"minecraft:diamond_sword",tag:{Damage:0},Count:1b}]}}
-> 
-
 ```
 **EX**:
 ```yaml
