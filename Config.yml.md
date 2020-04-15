@@ -148,6 +148,23 @@ They receive this by using the command `/hg kit <name of kit>`
 --**ENCHANT** - You can use Minecraft enchantment namespaces here, check out our [**Enchantment Cheat Sheet**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Enchantments), you can also add the level of the enchantment.  
 --**OWNER-NAME** - You can add an owner of a PLAYER_HEAD using `ownerName:playerNameHere`  
 --**DATA** - You can add any NBT string, the same as you would with the Minecraft `/give` command. (spaces must be replaced with `~`) ex: `data:{Unbreakable:1b,display:{Name:'{"text":"Bob\'s_Sword"}'}}`   
+  - You can also run a handy little command to get the NBT of an item. Simply hold the item you want to retrieve data for in your hand, and run `/hg nbt` ... HungerGames will print a line in console exactly how it should be used in the configs, here are a couple of examples:
+```
+# Here are some simple examples
+[05:12:38 INFO]: NBT string from ShaneBee:
+[05:12:38 INFO]: ENCHANTED_BOOK 1 data:{StoredEnchantments:[{id:"minecraft:loyalty",lvl:1s}]}
+[05:18:00 INFO]: NBT string from ShaneBee:
+[05:18:00 INFO]: POTION 1 data:{Potion:"minecraft:long_swiftness"}
+[05:18:32 INFO]: NBT string from ShaneBee:
+[05:18:32 INFO]: TIPPED_ARROW 1 data:{Potion:"minecraft:healing"}
+[05:19:10 INFO]: NBT string from ShaneBee:
+[05:19:10 INFO]: SUSPICIOUS_STEW 1 data:{Effects:[{EffectId:8b,EffectDuration:120}]}
+# Here is a crazy one using a shulker box
+[05:19:58 INFO]: NBT string from ShaneBee:
+[05:19:58 INFO]: ORANGE_SHULKER_BOX 1 data:{BlockEntityTag:{Items:[{Slot:0b,id:"minecraft:potion",tag:{Potion:"minecraft:long_night_vision"},Count:1b},{Slot:1b,id:"minecraft:iron_boots",tag:{Damage:0},Count:1b},{Slot:2b,id:"minecraft:diamond_chestplate",tag:{Damage:0},Count:1b},{Slot:3b,id:"minecraft:diamond_sword",tag:{Damage:0},Count:1b}]}}
+> 
+
+```
 **EX**:
 ```yaml
 items:
