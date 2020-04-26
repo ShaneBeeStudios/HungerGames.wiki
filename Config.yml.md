@@ -147,7 +147,7 @@ They receive this by using the command `/hg kit <name of kit>`
 --**LORE** - Supports color codes. Use underscores for spaces. Use colons to separate new lines of lore.   
 --**ENCHANT** - You can use Minecraft enchantment namespaces here, check out our [**Enchantment Cheat Sheet**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Enchantments), you can also add the level of the enchantment.  
 --**OWNER-NAME** - You can add an owner of a PLAYER_HEAD using `ownerName:playerNameHere`  
---**DATA** - You can add any NBT string, the same as you would with the Minecraft `/give` command. (spaces must be replaced with `~`) ex: `data:{Unbreakable:1b,display:{Name:'{"text":"Bob\'s_Sword"}'}}`   
+--**DATA** - You can add any NBT string, the same as you would with the Minecraft `/give` command. (spaces must be replaced with `~`) ex: `data:{Unbreakable:1b,display:{Name:'{"text":"Bob\'s~Sword"}'}}`   
   - You can also run a handy little command to get the NBT of an item. Simply hold the item you want to retrieve data for in your hand, and run `/hg nbt` ... HungerGames will print a line in console exactly how it should be used in the configs, here are a couple of examples:
 ```
 # Here are some simple examples
