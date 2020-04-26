@@ -58,7 +58,7 @@ bonus:
 --**ENCHANTS** - You can use Minecraft enchantment namespaces here, check out our  [**Enchantment Cheat Sheet**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Enchantments), you can also add the level of the enchantment.  
 --**COLOR** - You can dye certain items including potions, tipped arrows and leather armor. Use the [**Bukkit Dye Colors**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) or RGB color codes. You can use these websites to get [**potion color codes**](https://minecraft.tools/en/potion.php) or [**leather armor color codes**](https://minecraft.tools/en/armor.php)  
 --**CHANCE** - The optional amount of times this item is added to the list `x:2` <-- means this item has 2 chances of being added to the list.  
---**DATA** - You can add any NBT string, the same as you would with the Minecraft `/give` command. (spaces must be replaced with `~`) ex: `data:{Unbreakable:1b,display:{Name:'{"text":"Bob\'s_Sword"}'}}`   
+--**DATA** - You can add any NBT string, the same as you would with the Minecraft `/give` command. (spaces must be replaced with `~`) ex: `data:{Unbreakable:1b,display:{Name:'{"text":"Bob\'s~Sword"}'}}`   
   - You can also run a handy little command to get the NBT of an item. Simply hold the item you want to retrieve data for in your hand, and run `/hg nbt` ... HungerGames will print a line in console exactly how it should be used in the configs, here are a couple of examples:
 ```
 # Here are some simple examples
