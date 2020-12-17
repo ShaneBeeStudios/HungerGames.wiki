@@ -94,17 +94,19 @@ POTION_ITEM potion-type:POTION_EFFECT_TYPE:DURATION:AMPLIFIER
 POTION_ITEM potion-base:POTION_BASE
 ```
 --**POTION ITEM**: You can use **POTION**, **SPLASH_POTION**, **LINGERING_POTION** or **TIPPED_ARROW**     
---**POTION_EFFECT_TYPE**: You can use either [**Bukkit PotionEffectType Enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) or [**Minecraft Effect Namespaces**](https://minecraft.gamepedia.com/Status_effect#Effect_IDs)  
---**POTION_DATA**: Represents the base potions in Minecraft (ie: the ones in creative). You can use [**Bukkit PotionType Enums**](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) or the [**Minecraft Potion Namespaces**](https://minecraft.gamepedia.com/Potion#Java_Edition) 
+--**POTION_EFFECT_TYPE**: Represents potion effect types, used to create custom potions. You can use either [**Bukkit PotionEffectType Enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) or [**Minecraft Effect Namespaces**](https://minecraft.gamepedia.com/Status_effect#Effect_IDs)  
+--**POTION_DATA**: Represents the base potions in Minecraft (ie: the ones in creative), used to get an exact vanilla potion. You can use [**Bukkit PotionType Enums**](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) or the [**Minecraft Potion Namespaces**](https://minecraft.gamepedia.com/Potion#Java_Edition) 
 --**DURATION**: Time in ticks the potion will apply to the player  
 --**AMPLIFIER**: 0 = normal potion (Strength 1), 1 = stronger potion (Strength 2), 2 = strongest (Strength 3) (I dunno what happens when it goes higher)  
 --**COLOR**: Add different colours to your potions using RGB color codes or [**Bukkit Dye Colors**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). You can use [**THIS**](https://minecraft.tools/en/potion.php) website to get potion color codes.   
 --**MULTIPLE EFFECTS**: You can add multiple effects, separated by a semi-colon `;` - ex: `potion:HEAL:60:2;LUCK:50:1`   
 **EXAMPLES:**
 ```yaml
-- POTION potion:HEAL:60:2
-- SPLASH_POTION potion:HARM:20:1
-- POTION potion:HEAL:60:0 2 name:&bHealing_Potion color:1213666
-- POTION potion:HEAL:60:0;LUCK:50:1 2 name:&bLucky_Healing_Potion color:1213666
-- TIPPED_ARROW potion:POISON:320:2 1 name:&aPoisonous_Arrow color:green
+- POTION potion-type:HEAL:60:2
+- SPLASH_POTION potion-type:HARM:20:1
+- POTION potion-type:HEAL:60:0 2 name:&bHealing_Potion color:1213666
+- POTION potion-type:HEAL:60:0;LUCK:50:1 2 name:&bLucky_Healing_Potion color:1213666
+- TIPPED_ARROW potion-type:POISON:320:2 1 name:&aPoisonous_Arrow color:green
+- TIPPED_ARROW potion-base:long_poison
+- TIPPED_ARROW potion-base:strong_slowness
 ```
