@@ -36,10 +36,13 @@ items:
 - MELON_SLICE 1 x:4
 - COOKED_BEEF 1 x:2
 - ENDER_PEARL 1 x:2
-- POTION potion:SPEED:3600:1 1 x:2
-- POTION potion:HEAL:1:1 1 x:2
-- SPLASH_POTION potion:POISON:320:2 1
-- SPLASH_POTION potion:REGENERATION:660:1 1 x:2
+- POTION potion-type:SPEED:3600:1 1 x:2 name:&rPotion_of_Swiftness
+- POTION potion-type:HEAL:1:1 1 x:2 name:&rPotion_of_Healing
+- SPLASH_POTION potion-type:POISON:320:2 1 color:green name:&rSplash_Potion_of_Poison
+- SPLASH_POTION potion-type:REGENERATION:660:1 1 x:2 name:&rSplash_Potion_of_Regeneration
+- TIPPED_ARROW potion-base:long_poison
+- TIPPED_ARROW potion-base:strong_slowness
+- LINGERING_POTION potion-base:harming:false:false
 - APPLE 2 x:5
 # Bonus chest items (Will generate in trapped chests, shulker boxes and barrels)
 bonus:
@@ -95,15 +98,17 @@ They are done in the following fashion:
 ```yaml
 POTION_ITEM potion-type:POTION_EFFECT_TYPE:DURATION:AMPLIFIER
 POTION_ITEM potion-base:POTION_BASE
+POTION_ITEM potion-base:POTION_BASE:UPGRADED(boolean):EXTENDED(boolean)
 ```
 --**POTION ITEM**: You can use **POTION**, **SPLASH_POTION**, **LINGERING_POTION** or **TIPPED_ARROW**     
 --**POTION_EFFECT_TYPE**: Represents potion effect types, used to create custom potions. You can use either [**Bukkit PotionEffectType Enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) or [**Minecraft Effect Namespaces**](https://minecraft.gamepedia.com/Status_effect#Effect_IDs)  
---**POTION_BASE**: Represents the base vanilla potions in Minecraft, used to get an exact vanilla potion. You can use [**Bukkit PotionType Enums**](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) or the [**Minecraft Potion Namespaces**](https://minecraft.gamepedia.com/Potion#Java_Edition) 
+--**POTION_BASE**: Represents the base vanilla potions in Minecraft, used to get an exact vanilla potion. You can use [**Bukkit PotionType Enums**](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) or the [**Minecraft Potion Namespaces**](https://minecraft.gamepedia.com/Potion#Java_Edition). Can include "strong_" or "long_" to distinguish upgraded/extended potions, or you just use the upgraded/extended boolean options (see below).   
+--**UPGRADED/EXTENDED(booleans)**: Used with potion-base to determine if the potion is the upgraded/extended version    
 --**DURATION**: Time in ticks the potion will apply to the player  
 --**AMPLIFIER**: 0 = normal potion (Strength 1), 1 = stronger potion (Strength 2), 2 = strongest (Strength 3) (I dunno what happens when it goes higher)  
 --**COLOR**: Add different colours to your potions using RGB color codes or [**Bukkit Dye Colors**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). You can use [**THIS**](https://minecraft.tools/en/potion.php) website to get potion color codes.   
 --**MULTIPLE EFFECTS**: You can add multiple effects, separated by a semi-colon `;`   
-\- ex: `potion:HEAL:60:2;LUCK:50:1`    
+\- ex: `potion-type:HEAL:60:2;LUCK:50:1`    
 
 **EXAMPLES:**
 ```yaml
@@ -114,4 +119,6 @@ POTION_ITEM potion-base:POTION_BASE
 - TIPPED_ARROW potion-type:POISON:320:2 1 name:&aPoisonous_Arrow color:green
 - TIPPED_ARROW potion-base:long_poison
 - TIPPED_ARROW potion-base:strong_slowness
+- POTION potion-base:harming:true:false #represents a 'strong_harming' potion
+- SPLASH_POTION potion-base:poison:false:true #represents a 'long_poison' potion
 ```
