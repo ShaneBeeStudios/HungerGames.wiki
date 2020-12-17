@@ -90,10 +90,12 @@ bonus:
 ### **POTIONS** (as items):
 - You can add potions to your item list, they are done in this fashion:
 ```yaml
-POTION_ITEM potion:POTION_EFFECT_TYPE:DURATION:AMPLIFIER
+POTION_ITEM potion-type:POTION_EFFECT_TYPE:DURATION:AMPLIFIER
+POTION_ITEM potion-base:POTION_BASE
 ```
 --**POTION ITEM**: You can use **POTION**, **SPLASH_POTION**, **LINGERING_POTION** or **TIPPED_ARROW**     
---**POTION_EFFECT_TYPE**: You can use either [**Bukkit enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) or [**Minecraft Effect Namespaces**](https://minecraft.gamepedia.com/Status_effect#Effect_IDs)   
+--**POTION_EFFECT_TYPE**: You can use either [**Bukkit PotionEffectType Enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) or [**Minecraft Effect Namespaces**](https://minecraft.gamepedia.com/Status_effect#Effect_IDs)  
+--**POTION_DATA**: Represents the base potions in Minecraft (ie: the ones in creative). You can use [**Bukkit PotionType Enums**](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) or the [**Minecraft Potion Namespaces**](https://minecraft.gamepedia.com/Potion#Java_Edition) 
 --**DURATION**: Time in ticks the potion will apply to the player  
 --**AMPLIFIER**: 0 = normal potion (Strength 1), 1 = stronger potion (Strength 2), 2 = strongest (Strength 3) (I dunno what happens when it goes higher)  
 --**COLOR**: Add different colours to your potions using RGB color codes or [**Bukkit Dye Colors**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). You can use [**THIS**](https://minecraft.tools/en/potion.php) website to get potion color codes.   
