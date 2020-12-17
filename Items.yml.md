@@ -100,7 +100,7 @@ POTION_ITEM potion-base:POTION_BASE
 --**AMPLIFIER**: 0 = normal potion (Strength 1), 1 = stronger potion (Strength 2), 2 = strongest (Strength 3) (I dunno what happens when it goes higher)  
 --**COLOR**: Add different colours to your potions using RGB color codes or [**Bukkit Dye Colors**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). You can use [**THIS**](https://minecraft.tools/en/potion.php) website to get potion color codes.   
 --**MULTIPLE EFFECTS**: You can add multiple effects, separated by a semi-colon `;`   
-- ex: `potion:HEAL:60:2;LUCK:50:1`    
+\- ex: `potion:HEAL:60:2;LUCK:50:1`    
 
 **EXAMPLES:**
 ```yaml
