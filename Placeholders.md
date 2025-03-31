@@ -84,23 +84,3 @@ Hunger Games:
   liner:
   - ' - Deaths: %hungergames_lb_games_player%'
 ```
-
-### **Deprecated** Leaderboard Placeholders
-These will still work, but should not be used, use the new ones as seen above.
-```
-
-- hungergames_lb_score_<number>
-  # <number> = The spot in the leader board (ex: 1 = top)
-  # Will show the wins for the corresponding spot
-
-- hungergames_lb_player_<number>
-  # <number> = The spot in the leader board (ex: 1 = top)
-  # Will show the player for the corresponding spot
-
-- hungergames_lb_combined_<number>
-  # <number> = The spot in the leader board (ex: 1 = top)
-  # Will show the player and score combined (ex: "ShaneBee : 12")
-
-- hungergames_lb_player
-  # Will show a player's individual score, useful on player scoreboards
-```
