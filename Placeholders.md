@@ -4,31 +4,34 @@
 
 ```yaml
 Leaderboard Placeholders:
+# <stat> = The stat to check (options are: wins, deaths, kills or games)
+# <number> = The spot in the leader board (ex: 1 = top)
 
-  # <stat> = The stat to check (options are: wins, deaths, kills or games)
-  # <number> = The spot in the leader board (ex: 1 = top)
-- hungergames_lb_<stat>_p_<number>
   # Will show the player names for the corresponding stat and spot
-- hungergames_lb_<stat>_s_<number>
+- hungergames_lb_<stat>_p_<number>
   # Will show the score for the corresponding stat and spot
-- hungergames_lb_<stat>_c_<number>
+- hungergames_lb_<stat>_s_<number>
   # Will show a combined player name & score for the corresponding stat and spot
-- hungergames_lb_<stat>_player
+- hungergames_lb_<stat>_c_<number>
   # Will show a score for the corresponding stat for a specific player
+- hungergames_lb_<stat>_player
 ```
 ```yaml
 Other Placeholders:
-  # <arena> = The name of the arena
-- hungergames_status_<arena>
+# <arena> = The name of the arena
+
   # Will show the current status of this arena
-- hungergames_cost_<arena>
+- hungergames_status_<arena>
+  # Will show the current status of the player
+- hungergames_player_status
   # Will show the cost to enter this arena
-- hungergames_playerscurrent_<arena>
+- hungergames_cost_<arena>
   # Will show the current number of player playing in this arena
-- hungergames_playersmax_<arena>
+- hungergames_playerscurrent_<arena>
   # Will show the max amount of players that can join this arena
-- hungergames_playersmin_<arena>
+- hungergames_playersmax_<arena>
   # Will show the min amount of players required to start this arena
+- hungergames_playersmin_<arena>
 ```
 
 ### **Example usage in a scoreboard plugin**
