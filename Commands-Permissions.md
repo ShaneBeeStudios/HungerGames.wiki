@@ -12,6 +12,64 @@ Use the `hg.create` permission to be able to edit the arena.
 
 The base command for the game is `/hg`  
 Here is a list of subcommands
+<details>
+  <summary>All commands</summary>
+
+```
+Usage: 
+- /hungergames chest_drop
+- /hungergames create <name> <min-players> <max-players> <time>
+- /hungergames create <name> <min-players> <max-players> <time> <cost>
+- /hungergames debug <game>
+- /hungergames delete-arena <game>
+- /hungergames edit <game> chest-refill-repeat <time>
+- /hungergames edit <game> chest-refill-time <time>
+- /hungergames edit <game> border final_size <final_size>
+- /hungergames edit <game> border countdown_start <countdown_start>
+- /hungergames edit <game> border countdown_end <countdown_end>
+- /hungergames edit <game> border center_location <center_location>
+- /hungergames edit <game> info free_roam_time <seconds>
+- /hungergames edit <game> info cost <dollars>
+- /hungergames edit <game> info timer <seconds>
+- /hungergames edit <game> info min_players <min>
+- /hungergames edit <game> info max_players <max>
+- /hungergames edit <game> locations lobby_wall
+- /hungergames edit <game> locations clear_spawns
+- /hungergames edit <game> locations add_spawn <location>
+- /hungergames forcestart <game>
+- /hungergames join <game>
+- /hungergames join <game> <players>
+- /hungergames kit <kit_name>
+- /hungergames leave
+- /hungergames list
+- /hungergames listgames
+- /hungergames permissions
+- /hungergames refill_chests_now <game>
+- /hungergames reload
+- /hungergames reload confirm
+- /hungergames reload cancel
+- /hungergames setexit all
+- /hungergames setexit global
+- /hungergames setexit <game>
+- /hungergames spectate <game>
+- /hungergames status <game>
+- /hungergames stop <game>
+- /hungergames stopall
+- /hungergames team create <name>
+- /hungergames team invite <player>
+- /hungergames team accept
+- /hungergames team deny
+- /hungergames team teleport <player>
+- /hungergames toggle <game>
+- /hungergames nbt
+Aliases: hg
+```
+
+</details>
+
+<details>
+  <summary>All Permissions</summary>
+
 ```
 Permissions:
 'hungergames.command.create':
@@ -78,3 +136,5 @@ Permissions:
    Description: Toggle a game
    Default: op
 ```
+
+</details>
