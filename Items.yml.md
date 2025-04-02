@@ -171,6 +171,7 @@ items:
   - `weight` = How many times this item is added to the list
   - `item_name` = The base name of an item (think vanilla name, this cannot be changed in an anvil)
   - `custom_name` = A custom name applied on top of an item name (this can be changed in an anvil)
+  - `item_model` = A custom model applied to the item, see [Item Model](https://minecraft.wiki/w/Data_component_format#item_model) on McWiki for more info.
   - `lore` = A list of lore applied to the item
   - `enchantments` = A list of enchantments applied, in the format `id=level`, ex: `minecraft:sharpness=3`
   - `max_damage` = The durability of this item
