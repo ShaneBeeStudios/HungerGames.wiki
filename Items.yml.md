@@ -179,7 +179,7 @@ items:
   - `potion_effects` = A list of custom potion effects, see [Potion Effects](#potion-effects) below for more info.
   - `dyed_color` = An int color used to dye items such as leather armor
 
-# Potion Effects
+### Potion Effects
 You can apply custom potion effects to an item, the format is as follows:
 - `type` = The potion effect type, ex: `minecraft:night_vision`
 - `duration` = The ticks this item will last for, use `-1` for an infinite effect. Optional, defaults to 300 (15 seconds).
