@@ -1,6 +1,9 @@
 [**HOME**](https://github.com/ShaneBeeStudios/hungergames/wiki/Home)
 # __COMMANDS & PERMISSIONS__
 
+You can see all available permissions with the command `/hg permissions`  
+This will also show permissions you have setup for kits.
+
 When in game, you will be blocked from running non HG commands.   
 To bypass this, the permission is `hg.command.bypass`   
 
