@@ -3,64 +3,182 @@
 You can create a list of items that randomly generate in chests that you have placed in your arena.
 
 ### Ex: (Default)
-```yaml
-# Regular chest items (will generate in chests and chest drops)
+<details>
+  <summary>Default Items.yml Config</summary>
+  
+  ```yaml
+# This file stores items which will appear in chests/bonus chests in your arenas
+# For info on setup, check the wiki https://github.com/ShaneBeeStudios/HungerGames/wiki/Items.yml
 items:
-- STONE_SWORD 1 x:5
-- GOLDEN_SWORD 1
-- MUSHROOM_STEW 1 x:2
-- STONE_HOE 1
-- LEATHER_HELMET 1 x:2
-- LEATHER_CHESTPLATE 1 x:2
-- LEATHER_LEGGINGS 1 x:2
-- IRON_HELMET 1 x:2
-- IRON_CHESTPLATE 1 x:2
-- IRON_LEGGINGS 1 x:2
-- IRON_BOOTS 1 x:2
-- BOW 1 x:3
-- ARROW 20 x:2
-- MILK_BUCKET 1 x:2
-- FISHING_ROD 1
-- COMPASS 1
-- STICK 1 name:&6TrackingStick_&aUses:_5
-- GOLDEN_HELMET 1
-- GOLDEN_CHESTPLATE 1
-- BONE 1 x:2
-- GOLDEN_LEGGINGS 1
-- GOLDEN_BOOTS 1
-- DIAMOND_SWORD 1 name:&6Death_Dealer
-- GOLDEN_APPLE 1
-- CHAINMAIL_CHESTPLATE 1 x:1
-- CHAINMAIL_LEGGINGS 1 x:1
-- COOKIE 2 x:3
-- MELON_SLICE 1 x:4
-- COOKED_BEEF 1 x:2
-- ENDER_PEARL 1 x:2
-- POTION potion-type:SPEED:3600:1 1 x:2 name:&rPotion_of_Swiftness
-- POTION potion-type:HEAL:1:1 1 x:2 name:&rPotion_of_Healing
-- SPLASH_POTION potion-type:POISON:320:2 1 color:green name:&rSplash_Potion_of_Poison
-- SPLASH_POTION potion-type:REGENERATION:660:1 1 x:2 name:&rSplash_Potion_of_Regeneration
-- TIPPED_ARROW potion-base:long_poison
-- TIPPED_ARROW potion-base:strong_slowness
-- LINGERING_POTION potion-base:harming:false:false
-- APPLE 2 x:5
-# Bonus chest items (Will generate in trapped chests, shulker boxes and barrels)
-bonus:
-- DIAMOND_SWORD 1 enchant:sharpness:5 name:&3Power_Sword
-- DIAMOND_CHESTPLATE 1 enchant:protection:3 name:&aLife_Saver
+  regular:
+    - id: minecraft:stone_sword
+      count: 1
+      weight: 5
+    - id: minecraft:golden_sword
+      count: 1
+    - id: minecraft:mushroom_stew
+      count: 1
+      weight: 2
+    - id: minecraft:stone_hoe
+      count: 1
+    - id: minecraft:leather_helmet
+      count: 1
+      weight: 2
+    - id: minecraft:leather_chestplate
+      count: 1
+      weight: 2
+    - id: minecraft:leather_leggings
+      count: 1
+      weight: 2
+    - id: minecraft:iron_helmet
+      count: 1
+      weight: 2
+    - id: minecraft:iron_chestplate
+      count: 1
+      weight: 2
+    - id: minecraft:iron_leggings
+      count: 1
+      weight: 2
+    - id: minecraft:iron_boots
+      count: 1
+      weight: 2
+    - id: minecraft:bow
+      count: 1
+      weight: 3
+    - id: minecraft:arrow
+      count: 20
+      weight: 2
+    - id: minecraft:milk_bucket
+      count: 1
+      weight: 2
+    - id: minecraft:fishing_rod
+      count: 1
+    - id: minecraft:compass
+      count: 1
+    - id: minecraft:stick
+      count: 1
+      custom_name: '<gold>TrackingStick'
+      lore:
+        - '<green>Uses: 5'
+        - '<gray>Left click in the air'
+        - '<gray>To find nearby players'
+    - id: minecraft:golden_helmet
+      count: 1
+    - id: minecraft:golden_chestplate
+      count: 1
+    - id: minecraft:bone
+      count: 1
+      weight: 2
+    - id: minecraft:golden_leggings
+      count: 1
+    - id: minecraft:golden_boots
+      count: 1
+    - id: minecraft:diamond_sword
+      count: 1
+      custom_name: <gold>Death Dealer
+      enchantments:
+        - sharpness=1
+    - id: minecraft:golden_apple
+      count: 1
+    - id: minecraft:chainmail_chestplate
+      count: 1
+      weight: 1
+    - id: minecraft:chainmail_leggings
+      count: 1
+      weight: 1
+    - id: minecraft:cookie
+      count: 2
+      weight: 3
+    - id: minecraft:melon_slice
+      count: 1
+      weight: 4
+    - id: minecraft:cooked_beef
+      count: 1
+      weight: 2
+    - id: minecraft:ender_pearl
+      count: 1
+      weight: 2
+    - id: minecraft:potion
+      count: 1
+      custom_name: Potion of Swiftness
+      potion_effects:
+        - type: minecraft:speed
+          duration: 3600
+          amplifier: 1
+      weight: 2
+    - id: minecraft:potion
+      count: 1
+      custom_name: Potion of Healing
+      potion_effects:
+        - type: minecraft:instant_health
+          duration: 1
+          amplifier: 1
+      weight: 2
+    - id: minecraft:splash_potion
+      count: 1
+      custom_name: Splash Potion of Poison
+      potion_effects:
+        - type: minecraft:poison
+          duration: 320
+          amplifier: 2
+    - id: minecraft:splash_potion
+      count: 1
+      custom_name: Splash Potion of Regeneration
+      potion_effects:
+        - type: minecraft:regeneration
+          duration: 660
+          amplifier: 1
+      weight: 2
+    - id: minecraft:tipped_arrow
+      count: 1
+      potion: minecraft:long_poison
+    - id: minecraft:tipped_arrow
+      count: 1
+      potion: minecraft:strong_slowness
+    - id: minecraft:lingering_potion
+      count: 1
+      potion: minecraft:harming
+    - id: minecraft:apple
+      count: 2
+      weight: 5
+  bonus:
+    - id: minecraft:diamond_sword
+      count: 1
+      custom_name: <dark_aqua>Power Sword
+      enchantments:
+        - sharpness=5
+    - id: minecraft:diamond_chestplate
+      count: 1
+      custom_name: <green>Life Saver
+      enchantments:
+        - protection=3
+
 ```
+
+</details>
 
 ## **SETUP**:
 ### **ITEMS**:
 - You can add items to this list, which will generate randomly in the chests within your arena.
-- Supports items, stack size, names, lore, enchants, and chance  
---**ITEM** - Items must be SpigotAPI enum names found [**HERE**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) these are also the same names that show up when you are holding the item, in the items lore    
---**STACK SIZE** - This will be the amount in each stack  
---**NAME** - Supports color codes. Use underscores for spaces.  
---**LORE** - Supports color codes. Use underscores for spaces. Use colons to separate new lines of lore.   
---**ENCHANTS** - You can use Minecraft enchantment namespaces here, check out our  [**Enchantment Cheat Sheet**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Enchantments), you can also add the level of the enchantment.  
---**COLOR** - You can dye certain items including potions, tipped arrows and leather armor. Use the [**Bukkit Dye Colors**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) or RGB color codes. You can use these websites to get [**potion color codes**](https://minecraft.tools/en/potion.php) or [**leather armor color codes**](https://minecraft.tools/en/armor.php)  
---**CHANCE** - The optional amount of times this item is added to the list `x:2` <-- means this item has 2 chances of being added to the list.  
+- There are 3 sections:
+  - Regular = These items will spawn in regular chests at the start of the game
+  - Bonus = These items will spawn in bonus chests in the game
+  - Chest Drops = These items will spawn in chests that drop
+- Supported options for items:
+  - `id` = The ID of the item, supports a Minecraft namespace (ex: `minecraft:diamond_sword`) or without the namespace (ex: `diamond_sword`).
+  - `count` = The amount of items in one stack
+  - `max_stack_size` = The max amount of items in one stack
+  - `weight` = How many times this item is added to the list
+  - `item_name` = The base name of an item (think vanilla name, this cannot be changed in an anvil)
+  - `custom_name` = A custom name applied on top of an item name (this can be changed in an anvil)
+  - `lore` = A list of lore applied to the item
+  - `enchantments` = A list of enchantments applied, in the format `id=level`, ex: `minecraft:sharpness=3`
+  - `max_damage` = The durability of this item
+  - `damage` = The starting damage of this item
+  - `potion` = The base potion of an item (think vanilla creative mode potions). You can find the IDs on [McWiki](https://minecraft.wiki/w/Potion#Item_data)
+  - `potion_effects` = A list of custom potion effects, see below for more info.
+  - `dyed_color` = An int color used to dye items such as leather armor
+
 --**DATA** - You can add any NBT string, the same as you would with the Minecraft `/give` command. (spaces must be replaced with `~`) ex: `data:{Unbreakable:1b,display:{Name:'{"text":"Bob\'s~Sword"}'}}`   
   - You can also run a handy little command to get the NBT of an item. Simply hold the item you want to retrieve data for in your hand, and run `/hg nbt` ... HungerGames will print a line in console exactly how it should be used in the configs, here are a couple of examples:
 ```
@@ -88,37 +206,3 @@ bonus:
 ### **BONUS**:
 - Same as the items section, except will generate randomly in trapped chests, shulker boxes and barrels.  
 - Introduced in version **4.7.0**
-
-
-### **POTIONS** (as items):
-- You can add potions to your item list. There are two options:
-1) Custom potions using potion effect types, duration and amplifiers
-2) Using base vanilla Minecraft potions (the ones seen in creative mode)
-They are done in the following fashion:
-```yaml
-POTION_ITEM potion-type:POTION_EFFECT_TYPE:DURATION:AMPLIFIER
-POTION_ITEM potion-base:POTION_BASE
-POTION_ITEM potion-base:POTION_BASE:UPGRADED(boolean):EXTENDED(boolean)
-```
---**POTION ITEM**: You can use **POTION**, **SPLASH_POTION**, **LINGERING_POTION** or **TIPPED_ARROW**     
---**POTION_EFFECT_TYPE**: Represents potion effect types, used to create custom potions. You can use either [**Bukkit PotionEffectType Enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) or [**Minecraft Effect Namespaces**](https://minecraft.gamepedia.com/Status_effect#Effect_IDs)  
---**POTION_BASE**: Represents the base vanilla potions in Minecraft, used to get an exact vanilla potion. You can use [**Bukkit PotionType Enums**](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) or the [**Minecraft Potion Namespaces**](https://minecraft.gamepedia.com/Potion#Java_Edition). Can include "strong_" or "long_" to distinguish upgraded/extended potions, or you just use the upgraded/extended boolean options (see below).   
---**UPGRADED/EXTENDED(booleans)**: Used with potion-base to determine if the potion is the upgraded/extended version    
---**DURATION**: Time in ticks the potion will apply to the player  
---**AMPLIFIER**: 0 = normal potion (Strength 1), 1 = stronger potion (Strength 2), 2 = strongest (Strength 3) (I dunno what happens when it goes higher)  
---**COLOR**: Add different colours to your potions using RGB color codes or [**Bukkit Dye Colors**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). You can use [**THIS**](https://minecraft.tools/en/potion.php) website to get potion color codes.   
---**MULTIPLE EFFECTS**: You can add multiple effects, separated by a semi-colon `;`   
-\- ex: `potion-type:HEAL:60:2;LUCK:50:1`    
-
-**EXAMPLES:**
-```yaml
-- POTION potion-type:HEAL:60:2
-- SPLASH_POTION potion-type:HARM:20:1
-- POTION potion-type:HEAL:60:0 2 name:&bHealing_Potion color:1213666
-- POTION potion-type:HEAL:60:0;LUCK:50:1 2 name:&bLucky_Healing_Potion color:1213666
-- TIPPED_ARROW potion-type:POISON:320:2 1 name:&aPoisonous_Arrow color:green
-- TIPPED_ARROW potion-base:long_poison
-- TIPPED_ARROW potion-base:strong_slowness
-- POTION potion-base:harming:true:false #represents a 'strong_harming' potion
-- SPLASH_POTION potion-base:poison:false:true #represents a 'long_poison' potion
-```
