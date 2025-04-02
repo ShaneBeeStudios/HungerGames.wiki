@@ -9,6 +9,7 @@ Use the `hg.create` permission to be able to edit the arena.
 
 The base command for the game is `/hg`  
 Here is a list of subcommands
+```
 Permissions:
 'hungergames.command.create':
    Description: Create a new game arena
@@ -73,6 +74,4 @@ Permissions:
 'hungergames.command.toggle':
    Description: Toggle a game
    Default: op
-'hungergames.kit.stupid_class':
-   Description: Permission for kit 'name'
-   Default: false
+```
