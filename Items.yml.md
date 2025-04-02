@@ -179,6 +179,7 @@ items:
   - `potion` = The base potion of an item (think vanilla creative mode potions). You can find the IDs on [McWiki](https://minecraft.wiki/w/Potion#Item_data)
   - `potion_effects` = A list of custom potion effects, see [Potion Effects](#potion-effects) below for more info.
   - `dyed_color` = An int color used to dye items such as leather armor
+  - `nbt` = A string of NBT to apply to an item. This is useful when no other methods are available for your specific needs. You can use the `/hg nbt` command in game to spit out an NBT string of the item you're holding to console.
 
 ### Potion Effects
 You can apply custom potion effects to an item, the format is as follows:
