@@ -176,7 +176,7 @@ items:
   - `max_damage` = The durability of this item
   - `damage` = The starting damage of this item
   - `potion` = The base potion of an item (think vanilla creative mode potions). You can find the IDs on [McWiki](https://minecraft.wiki/w/Potion#Item_data)
-  - `potion_effects` = A list of custom potion effects, see below for more info.
+  - `potion_effects` = A list of custom potion effects, see [Potion Effects](#potion-effects) below for more info.
   - `dyed_color` = An int color used to dye items such as leather armor
 
 # Potion Effects
