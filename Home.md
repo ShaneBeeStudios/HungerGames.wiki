@@ -7,7 +7,10 @@ Welcome to the HungerGames wiki. Here you can find all the info you need to setu
 - Check out the [**Config Wiki**](https://github.com/ShaneBeeStudios/HungerGames/wiki/Config.yml) to learn how to configure the plugin.
 
 #### **Items:**
-- Check out the [**Items Wiki**](https://github.com/ShaneBeeStudios/HungerGames/wiki/Items.yml) to learn how to configure your items for chests and bonus chests.   
+- Check out the [**Items Wiki**](https://github.com/ShaneBeeStudios/HungerGames/wiki/Items.yml) to learn how to configure your items for chests and bonus chests. 
+
+#### **Kits:**
+- Check out the [**Kits Wiki**](https://github.com/ShaneBeeStudios/HungerGames/wiki/Kits) to learn how to configure kits for your games.  
 
 #### **Mobs:**
 - Check out the [**Mobs Wiki**](https://github.com/ShaneBeeStudios/hungergames/wiki/Mobs) to configure mobs to spawn during games. (coming soon)   
