@@ -179,30 +179,11 @@ items:
   - `potion_effects` = A list of custom potion effects, see below for more info.
   - `dyed_color` = An int color used to dye items such as leather armor
 
---**DATA** - You can add any NBT string, the same as you would with the Minecraft `/give` command. (spaces must be replaced with `~`) ex: `data:{Unbreakable:1b,display:{Name:'{"text":"Bob\'s~Sword"}'}}`   
-  - You can also run a handy little command to get the NBT of an item. Simply hold the item you want to retrieve data for in your hand, and run `/hg nbt` ... HungerGames will print a line in console exactly how it should be used in the configs, here are a couple of examples:
-```
-# Here are some simple examples
-[05:12:38 INFO]: NBT string from ShaneBee:
-[05:12:38 INFO]: ENCHANTED_BOOK 1 data:{StoredEnchantments:[{id:"minecraft:loyalty",lvl:1s}]}
-[05:18:00 INFO]: NBT string from ShaneBee:
-[05:18:00 INFO]: POTION 1 data:{Potion:"minecraft:long_swiftness"}
-[05:18:32 INFO]: NBT string from ShaneBee:
-[05:18:32 INFO]: TIPPED_ARROW 1 data:{Potion:"minecraft:healing"}
-[05:19:10 INFO]: NBT string from ShaneBee:
-[05:19:10 INFO]: SUSPICIOUS_STEW 1 data:{Effects:[{EffectId:8b,EffectDuration:120}]}
-# Here is a crazy one using a shulker box
-[05:19:58 INFO]: NBT string from ShaneBee:
-[05:19:58 INFO]: ORANGE_SHULKER_BOX 1 data:{BlockEntityTag:{Items:[{Slot:0b,id:"minecraft:potion",tag:{Potion:"minecraft:long_night_vision"},Count:1b},{Slot:1b,id:"minecraft:iron_boots",tag:{Damage:0},Count:1b},{Slot:2b,id:"minecraft:diamond_chestplate",tag:{Damage:0},Count:1b},{Slot:3b,id:"minecraft:diamond_sword",tag:{Damage:0},Count:1b}]}}
-```
-
-**EX**:
-```yaml
-- DIAMOND_SWORD 1 name:&3Mr_Sharpy lore:&7Super_sharp_sword:&7Be_very_careful enchant:sharpness:2 x:2
-- DIAMOND_SWORD 1 data:{Unbreakable:1b,display:{Name:'{"text":"Bob\'s_Sword"}'},Damage:500}
-- DIAMOND_PICKAXE 1 data:{CustomModelData:575757}
-```
-
-### **BONUS**:
-- Same as the items section, except will generate randomly in trapped chests, shulker boxes and barrels.  
-- Introduced in version **4.7.0**
+# Potion Effects
+You can apply custom potion effects to an item, the format is as follows:
+- `type` = The potion effect type, ex: `minecraft:night_vision`
+- `duration` = The ticks this item will last for, use `-1` for an infinite effect. Optional, defaults to 300 (15 seconds).
+- `amplifier` = The amplifier of the effect, with level I having value 0. Optional, defaults to 0.
+- `ambient` = Whether or not this is an effect provided by a beacon and therefore should be less intrusive on the screen. Optional, defaults to false.
+- `show_particles` = Whether or not this effect produces particles. Optional, defaults to true.
+- `show_icon` = Whether or not an icon should be shown for this effect. Optional, defaults to true.
