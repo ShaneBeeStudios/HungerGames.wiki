@@ -1,6 +1,8 @@
 Kits allow your players to pick a preset batch of items to use in your games.  
 
-You can define kits in the [Kits.yml](#kitsyml-config) file, as well as in individual arena files.
+You can define kits in the [Kits.yml](#kitsyml-config) file.  
+You can also plop your kits into individual arena files to allow different kits per arena.  
+The arena file will follow the same structure.
 
 ## Kits.yml Config
 ### Structure:
