@@ -1,7 +1,18 @@
 [**HOME**](https://github.com/ShaneBeeStudios/hungergames/wiki/Home)
-# __ARENA SETUP__
+# ARENA SETUP
 
-### How to setup an arena:
+## Pre Creation:
+- First step is to build your arena to your liking, decorate it, make it nice (or not, thats up to you).
+- Nest step is to place some chests:
+  - Place some regular chests in your arena.  
+  These will be the chests your players will initially grab items from.   
+  See [Items.yml](https://github.com/ShaneBeeStudios/HungerGames/wiki/Items.yml) for more info on what goes in those chests.
+  - You can also place some bonus chests.  
+  By default in the config this will be barrels, trapped chests and shulker boxes (You can change them).
+  - Alternatively to having static bonus chests, you can enable `chests.bonus.randomize` in the config.   
+  For this to work, simple go around your arena and place some pink wool (configurable) where you'd like your bonus chests to randomly be placed.   
+  When the game runs, these blocks will vanish and a percentage (configurable) of them will be replaced by bonus blocks.
+
    
 1) Build your arena to your liking, decorate it, make it nice.   
 2) Place some chests around your arena (These chests will randomly fill up when the game starts)   
