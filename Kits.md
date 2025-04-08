@@ -3,6 +3,7 @@ Kits allow your players to pick a preset batch of items to use in your games.
 ## Kits.yml Config
 <details>
   <summary>Default Kits.yml Config</summary>
+
 ```yaml
 ## KITS
 # Create new ones, rename the current ones, delete them, go nuts
@@ -227,6 +228,6 @@ kits:
       'minecraft:fire_resistance':
         duration: -1
         amplifier: 2
-
 ```
+
 </details>
