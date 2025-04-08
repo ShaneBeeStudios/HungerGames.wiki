@@ -3,6 +3,25 @@ Kits allow your players to pick a preset batch of items to use in your games.
 You can define kits in the [Kits.yml](#kitsyml-config) file, as well as in individual arena files.
 
 ## Kits.yml Config
+### Structure:
+```yaml
+kits:
+  'kit id': # Define the name of your kit
+    permission: # Optional permission for your kit
+    helmet:
+      # The item the player will have equipped on their head. This follows the item format from Items.yml
+    chestplate:
+      # The item the player will have equipped on their chest. This follows the item format from Items.yml
+    leggings:
+      # The item the player will have equipped on their legs. This follows the item format from Items.yml
+    boots:
+      # The item the player will have equipped on their feet. This follows the item format from Items.yml
+    items:
+      # A list of items given to the player. This follows the item format from Items.yml
+    potion_effects:
+      # A list of potion effects that will be applied to the player. See Items.yml for potion effect structure
+```
+### Default Kits.yml File:
 <details>
   <summary>Default Kits.yml Config</summary>
 
