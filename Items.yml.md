@@ -249,7 +249,7 @@ items:
   - `custom_name` = A custom name applied on top of an item name (this can be changed in an anvil)
   - `item_model` = A custom model applied to the item, see [Item Model](https://minecraft.wiki/w/Data_component_format#item_model) on McWiki for more info.
   - `lore` = A list of lore applied to the item
-  - `enchantments` = A list of enchantments applied, in the format `id=level`, ex: `minecraft:sharpness=3`
+  - `enchantments` = A list of enchantments, see [Enchantments](#enchantments) below for more info.
   - `max_damage` = The durability of this item
   - `damage` = The starting damage of this item
   - `potion` = The base potion of an item (think vanilla creative mode potions). You can find the IDs on [McWiki](https://minecraft.wiki/w/Potion#Item_data)
@@ -257,6 +257,17 @@ items:
   - `dyed_color` = An int color used to dye items such as leather armor
   - `nbt` = A string of NBT to apply to an item. This is useful when no other methods are available for your specific needs. You can use the `/hg nbt` command in game to spit out an NBT string of the item you're holding to console.
 
+### Enchantments:
+#### Format:
+```yaml
+enchantments:
+  'enchantment key': <level> # Key = the Minecraft enchantment key. Level = The level of the enchantment
+```
+#### Example:
+```yaml
+enchantments:
+  'minecraft:protection': 3
+```
 ### Potion Effects
 #### Format:
 ```yaml
