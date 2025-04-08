@@ -7,152 +7,228 @@ You can create a list of items that randomly generate in chests that you have pl
   <summary>Default Items.yml Config</summary>
   
   ```yaml
-# This file stores items which will appear in chests/bonus chests in your arenas
-# For info on setup, check the wiki https://github.com/ShaneBeeStudios/HungerGames/wiki/Items.yml
+# Items.yml
+# Default items that will populate in chests in your arena
+# There are 3 categories:
+# - 'regular' = Will populate in regular chests
+# - 'bonus' = Will populate in bonus chests (you can change the chest type in the config.yml)
+# - 'chest-drop' = Will populate in chest drops
+#
+# See wiki for more details: https://github.com/ShaneBeeStudios/HungerGames/wiki/Items.yml
 items:
   regular:
-    - id: minecraft:stone_sword
+    '1':
+      id: 'minecraft:stone_sword'
       count: 1
       weight: 5
-    - id: minecraft:golden_sword
+    '2':
+      id: 'minecraft:golden_sword'
       count: 1
-    - id: minecraft:mushroom_stew
-      count: 1
-      weight: 2
-    - id: minecraft:stone_hoe
-      count: 1
-    - id: minecraft:leather_helmet
+    '3':
+      id: 'minecraft:mushroom_stew'
       count: 1
       weight: 2
-    - id: minecraft:leather_chestplate
+    '4':
+      id: 'minecraft:stone_hoe'
+      count: 1
+    '5':
+      id: 'minecraft:leather_helmet'
       count: 1
       weight: 2
-    - id: minecraft:leather_leggings
+    '6':
+      id: 'minecraft:leather_chestplate'
       count: 1
       weight: 2
-    - id: minecraft:iron_helmet
+    '7':
+      id: 'minecraft:leather_leggings'
       count: 1
       weight: 2
-    - id: minecraft:iron_chestplate
+    '8':
+      id: 'minecraft:iron_helmet'
       count: 1
       weight: 2
-    - id: minecraft:iron_leggings
+    '9':
+      id: 'minecraft:iron_chestplate'
       count: 1
       weight: 2
-    - id: minecraft:iron_boots
+    '10':
+      id: 'minecraft:iron_leggings'
       count: 1
       weight: 2
-    - id: minecraft:bow
+    '11':
+      id: 'minecraft:iron_boots'
+      count: 1
+      weight: 2
+    '12':
+      id: 'minecraft:bow'
       count: 1
       weight: 3
-    - id: minecraft:arrow
+    '13':
+      id: 'minecraft:arrow'
       count: 20
       weight: 2
-    - id: minecraft:milk_bucket
+    '14':
+      id: 'minecraft:milk_bucket'
       count: 1
       weight: 2
-    - id: minecraft:fishing_rod
+    '15':
+      id: 'minecraft:fishing_rod'
       count: 1
-    - id: minecraft:compass
+    '16':
+      id: 'minecraft:compass'
       count: 1
-    - id: minecraft:stick
+    '17':
+      id: 'minecraft:stick'
       count: 1
       custom_name: '<gold>TrackingStick'
       lore:
         - '<green>Uses: 5'
         - '<gray>Left click in the air'
         - '<gray>To find nearby players'
-    - id: minecraft:golden_helmet
+    '18':
+      id: 'minecraft:golden_helmet'
       count: 1
-    - id: minecraft:golden_chestplate
+    '19':
+      id: 'minecraft:golden_chestplate'
       count: 1
-    - id: minecraft:bone
+    '20':
+      id: 'minecraft:bone'
       count: 1
       weight: 2
-    - id: minecraft:golden_leggings
+    '21':
+      id: 'minecraft:golden_leggings'
       count: 1
-    - id: minecraft:golden_boots
+    '22':
+      id: 'minecraft:golden_boots'
       count: 1
-    - id: minecraft:diamond_sword
+    '23':
+      id: 'minecraft:diamond_sword'
       count: 1
-      custom_name: <gold>Death Dealer
+      custom_name: '<gold>Death Dealer'
       enchantments:
-        - sharpness=1
-    - id: minecraft:golden_apple
+        'minecraft:sharpness': 1
+    '24':
+      id: 'minecraft:golden_apple'
       count: 1
-    - id: minecraft:chainmail_chestplate
+    '25':
+      id: 'minecraft:chainmail_chestplate'
       count: 1
       weight: 1
-    - id: minecraft:chainmail_leggings
+    '26':
+      id: 'minecraft:chainmail_leggings'
       count: 1
       weight: 1
-    - id: minecraft:cookie
+    '27':
+      id: 'minecraft:cookie'
       count: 2
       weight: 3
-    - id: minecraft:melon_slice
+    '28':
+      id: 'minecraft:melon_slice'
       count: 1
       weight: 4
-    - id: minecraft:cooked_beef
+    '29':
+      id: 'minecraft:cooked_beef'
       count: 1
       weight: 2
-    - id: minecraft:ender_pearl
+    '30':
+      id: 'minecraft:ender_pearl'
       count: 1
       weight: 2
-    - id: minecraft:potion
+    '31':
+      id: 'minecraft:potion'
       count: 1
-      custom_name: Potion of Swiftness
+      custom_name: 'Potion of Swiftness'
       potion_effects:
-        - type: minecraft:speed
+        'minecraft:speed':
           duration: 3600
           amplifier: 1
       weight: 2
-    - id: minecraft:potion
+    '32':
+      id: 'minecraft:potion'
       count: 1
-      custom_name: Potion of Healing
+      custom_name: 'Potion of Healing'
       potion_effects:
-        - type: minecraft:instant_health
+        'minecraft:instant_health':
           duration: 1
           amplifier: 1
       weight: 2
-    - id: minecraft:splash_potion
+    '33':
+      id: 'minecraft:splash_potion'
       count: 1
-      custom_name: Splash Potion of Poison
+      custom_name: 'Splash Potion of Poison'
       potion_effects:
-        - type: minecraft:poison
+        'minecraft:poison':
           duration: 320
           amplifier: 2
-    - id: minecraft:splash_potion
+    '34':
+      id: 'minecraft:splash_potion'
       count: 1
-      custom_name: Splash Potion of Regeneration
+      custom_name: 'Splash Potion of Regeneration'
       potion_effects:
-        - type: minecraft:regeneration
+        'minecraft:regeneration':
           duration: 660
           amplifier: 1
       weight: 2
-    - id: minecraft:tipped_arrow
+    '35':
+      id: 'minecraft:tipped_arrow'
       count: 1
-      potion: minecraft:long_poison
-    - id: minecraft:tipped_arrow
+      potion: 'minecraft:long_poison'
+    '36':
+      id: 'minecraft:tipped_arrow'
       count: 1
-      potion: minecraft:strong_slowness
-    - id: minecraft:lingering_potion
+      potion: 'minecraft:strong_slowness'
+    '37':
+      id: 'minecraft:lingering_potion'
       count: 1
-      potion: minecraft:harming
-    - id: minecraft:apple
+      potion: 'minecraft:harming'
+    '38':
+      id: 'minecraft:apple'
       count: 2
       weight: 5
   bonus:
-    - id: minecraft:diamond_sword
+    '1':
+      id: 'minecraft:diamond_sword'
       count: 1
-      custom_name: <dark_aqua>Power Sword
+      custom_name: '<dark_aqua>Power Sword'
       enchantments:
-        - sharpness=5
-    - id: minecraft:diamond_chestplate
+        'minecraft:sharpness': 5
+    '2':
+      id: 'minecraft:diamond_chestplate'
       count: 1
-      custom_name: <green>Life Saver
+      custom_name: '<green>Life Saver'
       enchantments:
-        - protection=3
-
+        'minecraft:protection': 3
+    '3':
+      id: 'minecraft:cooked_beef'
+      count: 6
+      weight: 3
+    '4':
+      id: 'minecraft:enchanted_golden_apple'
+      count: 1
+    '5':
+      id: 'minecraft:suspicious_stew'
+      count: 1
+      nbt: '{"minecraft:suspicious_stew_effects":[{duration:1200,id:"minecraft:night_vision"}]}'
+    '6':
+      id: 'minecraft:suspicious_stew'
+      count: 1
+      nbt: '{"minecraft:suspicious_stew_effects":[{duration:1200,id:"minecraft:regeneration"}]}'
+  chest-drop:
+    '1':
+      id: 'minecraft:netherite_axe'
+      enchantments:
+        'minecraft:efficiency': 5
+    '2':
+      id: 'minecraft:netherite_chestplate'
+      enchantments:
+        'minecraft:blast_protection': 2
+    '3':
+      id: 'minecraft:cooked_mutton'
+      custom_name: '<green>Power Mutton'
+      nbt: '{"minecraft:food":{nutrition:15,saturation:10.0f}}'
+    '4':
+      id: 'minecraft:shield'
+      nbt: '{"minecraft:banner_patterns":[{color:"red",pattern:"minecraft:cross"}],"minecraft:base_color":"cyan"}'
 ```
 
 </details>
@@ -182,10 +258,14 @@ items:
   - `nbt` = A string of NBT to apply to an item. This is useful when no other methods are available for your specific needs. You can use the `/hg nbt` command in game to spit out an NBT string of the item you're holding to console.
 
 ### Potion Effects
-You can apply custom potion effects to an item, the format is as follows:
-- `type` = The potion effect type, ex: `minecraft:night_vision`
-- `duration` = The ticks this item will last for, use `-1` for an infinite effect. Optional, defaults to 300 (15 seconds).
-- `amplifier` = The amplifier of the effect, with level I having value 0. Optional, defaults to 0.
-- `ambient` = Whether or not this is an effect provided by a beacon and therefore should be less intrusive on the screen. Optional, defaults to false.
-- `show_particles` = Whether or not this effect produces particles. Optional, defaults to true.
-- `show_icon` = Whether or not an icon should be shown for this effect. Optional, defaults to true.
+#### Format:
+```yaml
+potion_effects:
+  'type': # The potion effect type, ex: `minecraft:night_vision`
+    duration: <integer> # The ticks this item will last for, use `-1` for an infinite effect. Optional, defaults to 300 (15 seconds).
+    amplifier: <integer> # The amplifier of the effect, with level I having value 0. Optional, defaults to 0.
+    ambient:  <boolean> # Whether or not this is an effect provided by a beacon and therefore should be less intrusive on the screen. Optional, defaults to false.
+    show_particles: <boolean> # Whether or not this effect produces particles. Optional, defaults to true.
+    show_icon: <boolean> # Whether or not an icon should be shown for this effect. Optional, defaults to true.
+```
+
