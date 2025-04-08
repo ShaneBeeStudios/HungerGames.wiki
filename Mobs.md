@@ -5,6 +5,10 @@ Here you can customize which mobs spawn in your arenas, as well as the chances f
 You will find this info in the mobs.yml in the plugin's main folder.   
 You can also customize some of their features, such as name, armor, tools and the messages sent to tributes when a player dies from one of these mobs.
 
+## Default Mobs.yml File:
+You can define mobs in this file that will show up in all arenas.  
+Alternatively you can apply the same format in an arena file to have different mobs per arena.
+
 ```yaml
 # Mob Manager
 # Customize the mobs that spawn in your games
