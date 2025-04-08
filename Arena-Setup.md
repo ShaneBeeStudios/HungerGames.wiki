@@ -13,10 +13,24 @@
   For this to work, simple go around your arena and place some pink wool (configurable) where you'd like your bonus chests to randomly be placed.   
   When the game runs, these blocks will vanish and a percentage (configurable) of them will be replaced by bonus blocks.
 
-   
-1) Build your arena to your liking, decorate it, make it nice.   
-2) Place some chests around your arena (These chests will randomly fill up when the game starts)   
-2b) If you so choose, you can place bonus chests around your arena. These chests have a separate loot table which you can add special items. Bonus chests are trapped chests, shulker boxes and barrels.   
+## Initiate Arena:
+- Now that you've set up your lovely (or not lovely) arena, it's time to actually initiate it.   
+- Simply run the `/hg create` command.  It will require some parameters:
+  - `name` = This will be the name of your arena.
+  - `min-players` = The minimum amount of players that are required for the game to automatically start (must be >= 2).
+  - `max-players` = The maximum amount of players that can join a game (must be greater than min players).
+  - `time` = The time in seconds a game will run for.
+  - `cost` = How much the players will pay to enter the game [optional].
+- Once you run the command, you will be given a stick and some instructions to build your arena.
+  1) Select the first corner of your arena.
+  2) Select the second corner of your arena.
+  3) Select your spawns. You will right click on a block where a player will spawn above. Your yaw will also be saved but not your pitch.
+  4) Click the left most sign for your arena lobby (must be 3 wall signs in a row).
+- You're all ready to go!!!
+
+
+
+  
 3) Run the command `/hg wand` to give yourself the selector wand   
 4) Right click holding the wand, on the top block in the corner of your arena   
 5) Left click holding the wand, on the opposing corner of your arena at the lowest point (a few blocks below the ground is ok)   
