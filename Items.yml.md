@@ -279,4 +279,16 @@ potion_effects:
     show_particles: <boolean> # Whether or not this effect produces particles. Optional, defaults to true.
     show_icon: <boolean> # Whether or not an icon should be shown for this effect. Optional, defaults to true.
 ```
+#### Examples:
+```yaml
+potion_effects:
+  'minecraft:speed':
+    duration: 3600
+    amplifier: 1
+    show_particles: false
+    show_particles: true
+  'minecraft:instant_health':
+    duration: 1
+    amplifier: 1
+```
 
