@@ -36,7 +36,6 @@
 Each arena will get its own yaml file in the `/plugins/HungerGames/arenas/` folder.  
 This is an example of what you will find in the file:  
 ```yaml
-chest_refill: {}
 info:
   cost: 0
   timer: 300
