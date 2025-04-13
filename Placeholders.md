@@ -85,5 +85,5 @@ Hunger Games:
 5:
   interval: 100
   liner:
-  - ' - Deaths: %hungergames_lb_games_player%'
+  - ' - Games: %hungergames_lb_games_player%'
 ```
