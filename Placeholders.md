@@ -23,15 +23,15 @@ Other Placeholders:
   # Will show the current status of this arena
 - hungergames_status_<arena>
   # Will show the current status of the player
-- hungergames_player_status
+- hungergames_playerstatus
   # Will show the cost to enter this arena
 - hungergames_cost_<arena>
   # Will show the current number of player playing in this arena
-- hungergames_players_current_<arena>
+- hungergames_playerscurrent_<arena>
   # Will show the max amount of players that can join this arena
-- hungergames_players_max_<arena>
+- hungergames_playersmax_<arena>
   # Will show the min amount of players required to start this arena
-- hungergames_players_min_<arena>
+- hungergames_playersmin_<arena>
 ```
 
 ### **Example usage in a scoreboard plugin**
