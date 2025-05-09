@@ -25,6 +25,6 @@ Welcome to the HungerGames wiki. Here you can find all the info you need to setu
 For all commands/permissions you can simple run the `/hg permissions` command to spit out a list.  
 You can also check out the [**Commands & Permissions Wiki**](https://github.com/ShaneBeeStudios/HungerGames/wiki/Commands-Permissions)  
 
-### __bSTATS:__
+## bSTATS:
 This plugin uses bStats to collect information about the plugin and the server. The information sent is VERY VERY little and VERY VERY SELDOM (every 30 minutes). This will not impact the performance of your server what-so-ever. The information collected is just to help plugin developers see how well their plugin is doing. Please make sure to keep bStats enabled on your server to help plugin develops out.  
 You can find our bStats metrics [**HERE**](https://bstats.org/plugin/bukkit/HungerGames-SB/25144)
