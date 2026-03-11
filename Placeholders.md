@@ -45,15 +45,15 @@ ShaneBee : 31
 1:
   interval: 100
   liner:
-  - '&b%hungergames_lb_wins_p_1% &7: &a%hungergames_lb_wins_s_1%'
+  - '&b%hungergames_lb_wins_p_0% &7: &a%hungergames_lb_wins_s_0%'
 2:
   interval: 100
   liner:
-  - '&b%hungergames_lb_kills_p_1% &7: &a%hungergames_lb_kills_s_1%'
+  - '&b%hungergames_lb_kills_p_0% &7: &a%hungergames_lb_kills_s_0%'
 3:
   interval: 100
   liner:
-  - '&b%hungergames_lb_deaths_p_1% &7: &a%hungergames_lb_deaths_s_1%'
+  - '&b%hungergames_lb_deaths_p_0% &7: &a%hungergames_lb_deaths_s_0%'
 ```
 
 ### **Another Example**
