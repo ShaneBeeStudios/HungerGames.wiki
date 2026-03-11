@@ -5,7 +5,7 @@
 ```yaml
 Leaderboard Placeholders:
 # <stat> = The stat to check (options are: wins, deaths, kills or games)
-# <number> = The spot in the leader board (ex: 0 = top)
+# <number> = The spot in the leader board (ex: 0 = top, 10 = bottom(ish))
 
   # Will show the player names for the corresponding stat and spot
 - hungergames_lb_<stat>_p_<number>
